@@ -1,2 +1,5 @@
 <Solution>
+  <Folder Name="/Aspire/">
+    <Project Path="src/Aspire/SmartTicket.AppHost/SmartTicket.AppHost.csproj" />
+  </Folder>
 </Solution>
