@@ -1,0 +1,52 @@
+<Project>
+
+	<PropertyGroup>
+
+		<!-- Enable Central Package Management -->
+		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+
+		<!-- Prevent individual projects from overriding versions -->
+		<CentralPackageVersionOverrideEnabled>false</CentralPackageVersionOverrideEnabled>
+
+		<!-- Keep transitive dependency pinning disabled initially -->
+		<CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
+
+	</PropertyGroup>
+
+	<!-- Aspire and Service Discovery -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- API Gateway -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Database and Persistence -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Distributed Messaging -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Authentication and Authorization -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Observability and Resilience -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Application and Domain -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Artificial Intelligence -->
+	<ItemGroup>
+	</ItemGroup>
+
+	<!-- Testing -->
+	<ItemGroup>
+	</ItemGroup>
+
+</Project>
